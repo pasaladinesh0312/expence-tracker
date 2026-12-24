@@ -1,0 +1,16 @@
+Example outputs using the included 15 sample records (June 2026)
+
+Monthly summary for 2026-06
+Total spent: 10600.00
+Highest category: Shopping (3200.00)
+Average per calendar day: 353.33
+
+Spending by category:
+Education: 1500.00
+Entertainment: 900.00
+Food: 2000.00
+Shopping: 3200.00
+Travel: 3000.00
+Total: 10600.00
+
+Note: Run the program yourself to capture genuine screenshots for your report.
